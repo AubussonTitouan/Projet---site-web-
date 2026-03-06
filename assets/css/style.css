@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
+
+* {
+    font-family: "Afacad Flux", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient()
+    
+}
+
+nav {
+    position: relative;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    flex-flow: nowrap row;
+    width: calc(100% - 4rem);
+    background-color: #FDFAF0;
+    font-size: 1.5rem;
+    justify-content: space-between;
+    cursor: default;
+}
+
+.burger {
+    display: flex;
+    flex-flow: nowrap column;
+    font-size: 1.2rem;
+}
+
+.burger .menu {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5vw;
+    width: calc(100% - 1rem);
+    bottom: 0;
+    margin: 0;
+    background-color: #FDFAF0;
+    transform: translateY(50%) scaleY(0);
+    list-style: none;
+    padding: 2rem 0.5rem;
+    padding-top: 0;
+    left: 0;
+    transition: 0.2s ease-in-out;
+    transition-delay: 0.2s;
+}
+
+.burger .menu .cat {
+    display: flex;
+    flex-direction: column;
+}
+
+.burger .menu .cat h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1rem;
+    font-weight: 200;
+    color: #4F4F4F;
+}
+
+.burger:hover .menu {
+    transform: translateY(100%) scaleY(1);
+    transition: 0.2s ease-in-out;
+}
+
+.burger .menu li {
+    padding: 5px 15px;
+    border-bottom: solid 1px rgb(56, 56, 56);
+}
+
+.burger .menu a {
+    color: black;
+    text-decoration: none;
+}
+
+.burger .menu li:last-child {
+    border-bottom: none;
+}
+
+/*------------ CSS login & sign-up ------------ */
+.content {
+   flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f5f5;
+}
+
+
+.left-section,
+.right-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.login-box {
+    width: 80%;
+    max-width: 400px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+.container {
+    display: flex;
+    width: 95%;
+    height: 95%;
+    border: 1px solid #ccc;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.left-section {
+    flex: 1;
+    display: flex;
+}
+
+.left-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.right-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow-y: scroll;
+    scrollbar-color: #FDFAF0;
+    scrollbar-width: thin;
+}
+
+.close-btn {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+.login-box {
+    width: 80%;
+}
+
+
+h2 {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+
+.sign-in, .sign-up {
+    cursor: pointer;
+}
+.sign-in {
+    border-bottom: 2px solid black;
+    margin-right: 20px;
+    margin-left: 20px;
+    display: inline-block;
+}
+
+.sign-up {
+    color: lightgray;
+    border-bottom: 2px solid lightgray;
+    display: inline-block;
+}
+
+.sign-up:hover {
+    border-bottom: 2px solid black;
+    color: black;
+}
+.sign-up a {
+    text-decoration: none;
+}
+
+
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+label {
+    margin-bottom: 5px;
+}
+
+input {
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-bottom: 2px solid #929292;
+}
+
+input:focus {
+    outline: none;
+    border-bottom: 2px solid #929292;
+}
+.calendar {
+    display: flex;
+    justify-content: space-between;
+}
+.connexion {
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 16px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.connexion:hover {
+    background-color: #333;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.options a {
+    color: #555;
+    text-decoration: none;
+}
+
+.options a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+    }
+
+    .close-btn {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+}
+
+
+
+/*------------ CSS PANIER ------------ */
+
+
+.panier {
+
+    display: flex;
+    height: 110vh;
+    width: 100%;
+}
+
+.panier img {
+    width: 25%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.produits{
+    width: 50%;
+    border-left:2px solid #4F4F4F;
+
+}
+
+.produits ul  {
+    display: flex;
+    flex-direction: column;
+    list-style:none;
+    justify-content: space-evenly;
+    height: 100vh;
+    
+}
+
+.produits ul li{
+    border: 2px solid #4F4F4F;
+    margin-right: 20px;
+}
+
+
+.bague {
+    margin-right: 15px;
+    float: left;
+}
+
+.details{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    text-align: center;
+    border:none;
+    border-left:2px solid #4F4F4F;
+    width:25%;
+    overflow-y: scroll;
+    scrollbar-color: #FDFAF0;
+    scrollbar-width: thin;
+    
+}
+
+ul.objets{
+    border-bottom: 2px solid #4F4F4F;
+}
+
+ul.objets li {
+    margin-bottom: 10px;
+    list-style: none;
+    text-align: left;
+}
+
+.final{
+    margin-bottom: 45%;
+}
+
+.total{
+    float: left;
+    text-align: left;
+    margin-left: 40px;
+}
+
+.valider{   
+    margin: auto;
+    margin-top: 50px;
+    height: 60px;
+    width: 80%;
+    background-color: #4F4F4F;
+}
+
+.imagepanier{
+    color: black;
+}
